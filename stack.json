@@ -1,0 +1,99 @@
+{
+ "fetchedAt": "2026-11-26T15:23:21Z",
+ "owner": "ahnaftahmidx",
+ "repos": 0,
+ "languages": [],
+ "tools": [
+  {
+   "name": "Lovable",
+   "repos": 0,
+   "via": [
+    "owner-provided profile information"
+   ],
+   "icon": null
+  },
+  {
+   "name": "React",
+   "repos": 0,
+   "via": [
+    "owner-provided profile information"
+   ],
+   "icon": null
+  },
+  {
+   "name": "TypeScript",
+   "repos": 0,
+   "via": [
+    "owner-provided profile information"
+   ],
+   "icon": null
+  },
+  {
+   "name": "Supabase",
+   "repos": 0,
+   "via": [
+    "owner-provided profile information"
+   ],
+   "icon": null
+  },
+  {
+   "name": "JavaScript",
+   "repos": 0,
+   "via": [
+    "owner-provided profile information"
+   ],
+   "icon": null
+  },
+  {
+   "name": "HTML",
+   "repos": 0,
+   "via": [
+    "owner-provided profile information"
+   ],
+   "icon": null
+  },
+  {
+   "name": "CSS",
+   "repos": 0,
+   "via": [
+    "owner-provided profile information"
+   ],
+   "icon": null
+  },
+  {
+   "name": "Git",
+   "repos": 0,
+   "via": [
+    "owner-provided profile information"
+   ],
+   "icon": null
+  },
+  {
+   "name": "GitHub",
+   "repos": 0,
+   "via": [
+    "owner-provided profile information"
+   ],
+   "icon": null
+  }
+ ],
+ "ai": [],
+ "site": [
+  {
+   "name": "Lovable",
+   "via": "DreamVerse development",
+   "icon": null
+  },
+  {
+   "name": "Supabase",
+   "via": "DreamVerse backend",
+   "icon": null
+  },
+  {
+   "name": "Web Development",
+   "via": "personal focus",
+   "icon": null
+  }
+ ],
+ "source": "Owner-provided profile/project context; not measured repository language statistics."
+}

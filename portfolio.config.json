@@ -1,0 +1,64 @@
+{
+  "identity": {
+    "name": "Ahnaf Tahmid",
+    "barTitle": "AHNAF TAHMID",
+    "terminalUser": "ahnaftahmidx",
+    "domain": "ahnaftahmidx",
+    "tagline": "Building Ideas Into Reality",
+    "github": "ahnaftahmidx",
+    "storagePrefix": "ahnaftahmidx"
+  },
+  "about": {
+    "bio": "I'm Ahnaf, an experienced web developer focused on creating engaging digital experiences and useful web applications. I turn ideas into reality through thoughtful design, modern web technologies, and continuous learning.",
+    "extra": "Founder & Creator of DreamVerse \u00b7 Web Developer"
+  },
+  "links": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/ahhnnaf/"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/ahnaftahmidx"
+    },
+    {
+      "label": "DreamVerse",
+      "url": "https://dreamverse-creative-social.lovable.app"
+    }
+  ],
+  "work": [],
+  "projects": [
+    {
+      "name": "DreamVerse",
+      "tag": "Creative Social Universe \u00b7 Web App",
+      "desc": "A creative social universe bringing creativity, technology, and community together. Built to connect creators through profiles, community features, messaging, galleries, music, games, and AI-powered experiences.",
+      "long": "DreamVerse is an ambitious social and creative platform designed around the idea that where dreams become reality. It brings community, creator profiles, sharing, messaging, galleries, music, games, and AI experiences together in one evolving web destination. The project is being developed with Lovable and a connected cloud backend.",
+      "githubRepo": "",
+      "shots": [],
+      "stack": [
+        "Lovable",
+        "React",
+        "TypeScript",
+        "Supabase",
+        "Web Development"
+      ],
+      "url": "https://dreamverse-creative-social.lovable.app"
+    }
+  ],
+  "talks": [],
+  "wallRepos": [],
+  "siteStack": [
+    {
+      "name": "Lovable",
+      "via": "DreamVerse development"
+    },
+    {
+      "name": "Supabase",
+      "via": "DreamVerse backend"
+    },
+    {
+      "name": "Web Development",
+      "via": "personal focus"
+    }
+  ]
+}
